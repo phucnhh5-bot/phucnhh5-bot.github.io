@@ -514,3 +514,30 @@ h1 {
         justify-content: space-between;
     }
 }
+
+/* Dấu tích tròn cho Achievements */
+.achievements ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.achievements li {
+    position: relative;
+    padding-left: 32px;
+}
+
+.achievements li::before {
+    content: "✓";
+    position: absolute;
+    top: 3px;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--main);
+    color: var(--on-main);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+}
