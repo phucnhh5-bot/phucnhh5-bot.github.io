@@ -10,24 +10,33 @@ jobs:
     points:
       - "Analyzed post office issues to find root causes and proposed process or feature solutions."
       - "Turned operational and key account needs into business requirements for Product and Tech."
+      - "Rolled out and monitored pilots at post offices, and followed up on adoption until errors decreased."
+      - "Built an SLA dashboard by region, province and warehouse, auto-updated from SQL via Apps Script."
       - "POP pilot: compensation cases down 62.5%, compensation value down 61.9%."
 
   - role: "Implementation Specialist"
     company: "Giao Hang Tiet Kiem (GHTK)"
     period: "06/2022 – 06/2026"
     points:
-      - "Cut out-of-KPI costs by 50-60% per month."
-      - "Built dedicated SOPs for MWG and Apple."
-      - "Wrote BRDs and tested new system features with Dev and DA."
+      - "Reviewed out-of-KPI cost requests with system data, cutting these costs by 50-60% per month."
+      - "Built dedicated SOPs for MWG and Apple, and the payment reconciliation process for pharmacy partners."
+      - "Key account results: MWG 100% first-attempt pickup, Apple 100% of commitments met, TikTok 95% on-time delivery."
+      - "Wrote BRDs and tested new features with Dev and DA, including a salary surcharge screen that replaced manual approval."
+      - "Set up daily early-warning statistics for overdue shipments, so operations could act before backlog built up."
 
 skills:
   - "SOP design"
+  - "Process mapping"
   - "Cost control"
   - "BRD"
+  - "System testing and rollout"
   - "SQL"
   - "Excel, Power Query"
   - "Apps Script"
+  - "AI tools (Claude)"
+  - "Power BI (learning)"
+  - "Python (learning)"
 
 about:
   - "My work sits between post offices, Product and Tech. I capture problems on the ground, trace the cause in the data, and turn the fix into an SOP or a system feature."
-  - "I have controlled committed lead time for TikTok, MWG and Apple, and rolled out new processes to post offices. My degree is in Finance and Banking."
+  - "I have controlled committed lead time for TikTok, MWG and Apple, and rolled out new processes to post offices. My degree is in Finance and Banking from the Industrial University of Ho Chi Minh City."
