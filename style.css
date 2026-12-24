@@ -136,3 +136,52 @@ main {
         font-size: 38px;
     }
 }
+
+/* Thanh menu cố định */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    border-bottom: 1px solid #d5dce5;
+}
+
+.menu-content {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    height: 64px;
+}
+
+.menu a {
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: var(--main);
+    text-decoration: underline;
+}
+
+.menu .logo {
+    margin-right: auto;
+    padding: 6px 12px;
+    background: var(--main);
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .menu-content {
+        gap: 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+}
