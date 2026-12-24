@@ -65,17 +65,24 @@ jobs:
 
 skills:
   - name: "Operations"
+    icon: "operations"
     items: ["SOP design", "Cost control", "Productivity", "Process mapping"]
   - name: "Business analysis"
+    icon: "analysis"
     items: ["Requirements", "BRD", "Testing", "System rollout"]
   - name: "Data"
-    items: ["SQL", "Excel (index/match, pivots, Power Query)", "Apps Script"]
+    icon: "data"
+    items: ["SQL", "Excel (index/match, pivots)", "Power Query", "Apps Script"]
   - name: "Soft skills"
+    icon: "people"
     items: ["Cross-functional work", "Influence without authority"]
   - name: "LLM & AI tools"
-    items: ["Claude", "OpenClaw", "AI-assisted analysis", "AI-assisted reporting", "Documentation"]
+    icon: "ai"
+    items: ["Claude", "OpenClaw", "AI-assisted analysis", "AI-assisted reporting"]
   - name: "Tools"
+    icon: "tools"
     items: ["Git", "GitHub Pages", "Google Antigravity", "Google Sheets"]
+  
 
 learning:
   - "Power BI: operations dashboards for cost, SLA and productivity"
