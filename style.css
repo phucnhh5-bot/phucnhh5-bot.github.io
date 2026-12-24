@@ -206,3 +206,95 @@ h4 {
     margin: 6px 0 0;
     padding-left: 20px;
 }
+
+/* Phần Get in touch cuối trang */
+.touch {
+    margin-top: 72px;
+    text-align: center;
+}
+
+.touch h2 {
+    margin: 0 0 8px;
+}
+
+.touch-text {
+    max-width: 520px;
+    margin: 0 auto 32px;
+    color: var(--muted);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 28px 12px;
+    border: 1px solid #d5dce5;
+    border-radius: 12px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+a.card:hover {
+    border-color: var(--main);
+    background: var(--soft);
+}
+
+.card p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: var(--main);
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+/* Ba chỉ số ở đầu trang */
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 36px;
+    margin: 28px 0 12px;
+}
+
+.stats div {
+    width: 170px;
+    line-height: 1.35;
+}
+
+.stats strong {
+    display: block;
+    color: var(--main);
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+.stats span {
+    color: var(--muted);
+}

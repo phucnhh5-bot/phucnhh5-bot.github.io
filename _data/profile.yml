@@ -85,3 +85,16 @@ learning:
 education:
   - "Industrial University of Ho Chi Minh City, Major: Finance – Banking"
   - "Foreign language: English (Intermediate)"
+
+contact_text: "Open to opportunities in operations excellence, process improvement and data analysis."
+linkedin: "https://www.linkedin.com/in/ph%C3%BAc-nguy%E1%BB%85n-905b1a202/"
+phone: "0931365417"
+location: "Ho Chi Minh City"
+
+stats:
+  - number: "4+"
+    label: "YEARS EXPERIENCE"
+  - number: "5"
+    label: "KEY PROJECTS"
+  - number: "50-60%"
+    label: "OUT-OF-KPI COST CUT"
