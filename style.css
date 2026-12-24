@@ -541,3 +541,65 @@ h1 {
     line-height: 20px;
     text-align: center;
 }
+
+/* Mục Skills dạng thẻ */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 24px;
+    border-radius: 12px;
+    background: var(--soft);
+}
+
+.skill-card ul {
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-card li {
+    padding: 3px 0;
+}
+
+.skill-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    background: var(--main);
+    color: var(--icon-text);
+}
+
+.skill-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+/* 3 thẻ đầu tô đậm */
+.skill-card:nth-child(-n+3) {
+    background: var(--brand);
+    color: #ffffff;
+}
+
+.skill-card:nth-child(-n+3) h3 {
+    color: var(--accent);
+}
+
+.skill-card:nth-child(-n+3) .skill-icon {
+    background: var(--accent);
+    color: var(--brand);
+}
+
+@media (max-width: 700px) {
+    .skill-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
