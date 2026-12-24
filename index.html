@@ -43,18 +43,48 @@ layout: null
     <div class="job">
       <h3>{{ job.role }}</h3>
       <p class="period">{{ job.company }}, {{ job.period }}</p>
+      {% for area in job.areas %}
+      <h4>{{ area.title }}</h4>
       <ul>
-        {% for point in job.points %}
+        {% for point in area.points %}
         <li>{{ point }}</li>
         {% endfor %}
       </ul>
+      {% if area.achievements %}
+      <div class="achievements">
+        <strong>Achievements</strong>
+        <ul>
+          {% for item in area.achievements %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% endfor %}
     </div>
     {% endfor %}
 
     <h2 id="skills">Skills</h2>
+    {% for group in site.data.profile.skills %}
+    <h4>{{ group.name }}</h4>
     <ul class="skills">
-      {% for skill in site.data.profile.skills %}
-      <li>{{ skill }}</li>
+      {% for item in group.items %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+
+    <h2 id="learning">Continuous learning</h2>
+    <ul>
+      {% for item in site.data.profile.learning %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+
+    <h2 id="education">Education</h2>
+    <ul>
+      {% for item in site.data.profile.education %}
+      <li>{{ item }}</li>
       {% endfor %}
     </ul>
 

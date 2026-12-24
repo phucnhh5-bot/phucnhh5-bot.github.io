@@ -1,42 +1,85 @@
 name: "Nguyễn Hồ Hồng Phúc"
-title: "Operations Excellence Analyst"
+title: "Operations Excellence Analyst | Process, Cost & Performance"
 intro: "4+ years in e-commerce delivery operations at GHTK and GHN. I use data to find cost leakages, standardize SOPs and improve processes."
 email: "phucnhh5.work@gmail.com"
 
+about:
+  - "Operations Excellence (4+ years at GHTK, GHN): standardized SOPs, found cost leakages with data and cut out-of-KPI costs by 50-60% per month. Finance & Banking background."
+  - "E-commerce and 3PL: controlled committed Lead Time for TikTok, MWG and Apple, set up dedicated processes for key accounts, rolled out new processes and system features to post offices."
+  - "Data: SQL, advanced Excel, Power Query, auto-updated performance dashboards, data-field requirements with Dev and DA. Fast learner using AI tools (Claude). Learning Power BI."
+
 jobs:
   - role: "Operational Excellence Specialist"
-    company: "Giao Hang Nhanh (GHN)"
+    company: "Giao Hang Nhanh Joint Stock Company (GHN)"
     period: "06/2026 – 11/2026"
-    points:
-      - "Analyzed post office issues to find root causes and proposed process or feature solutions."
-      - "Turned operational and key account needs into business requirements for Product and Tech."
-      - "Rolled out and monitored pilots at post offices, and followed up on adoption until errors decreased."
-      - "Built an SLA dashboard by region, province and warehouse, auto-updated from SQL via Apps Script."
-      - "POP pilot: compensation cases down 62.5%, compensation value down 61.9%."
+    areas:
+      - title: "Process Improvement & Business Analysis"
+        points:
+          - "Captured issues from post offices, extracted and analyzed data to find root causes, proposed process or feature solutions."
+          - "Turned operational needs and Key Account requirements into business requirements for Product and Tech."
+          - "Proposed improvements to delivery, pickup, return and transfer ticket flows: alerts for urgent-tagged orders, quality time windows matched to operations' working hours."
+      - title: "Pilots, SOP Adoption & Scale-up"
+        points:
+          - "Worked with Product to define pilot data to capture (photos, handling time, location), then rolled out and monitored pilots at post offices."
+          - "Monitored adoption and error rates after rollout, identified post offices applying the process incorrectly and followed up until errors decreased."
+        achievements:
+          - "POP pilot: case/volume rate fell from 0.63% to 0.33%, compensation cases down 62.5%, compensation value down 61.9% (08-09/2026)."
+          - "POD evaluation at 4 post offices: 3 of 4 showed no productivity decline, providing a data baseline before scale-up."
+          - "Performance dashboard for SLA %OPR by region, province, warehouse, auto-updated from SQL via Apps Script, ranking weak sites for focused support."
 
   - role: "Implementation Specialist"
-    company: "Giao Hang Tiet Kiem (GHTK)"
+    company: "Giao Hang Tiet Kiem Joint Stock Company (GHTK)"
     period: "06/2022 – 06/2026"
-    points:
-      - "Reviewed out-of-KPI cost requests with system data, cutting these costs by 50-60% per month."
-      - "Built dedicated SOPs for MWG and Apple, and the payment reconciliation process for pharmacy partners."
-      - "Key account results: MWG 100% first-attempt pickup, Apple 100% of commitments met, TikTok 95% on-time delivery."
-      - "Wrote BRDs and tested new features with Dev and DA, including a salary surcharge screen that replaced manual approval."
-      - "Set up daily early-warning statistics for overdue shipments, so operations could act before backlog built up."
+    areas:
+      - title: "Operational KPI Monitoring & Root Cause Analysis (06/2022 – 12/2023)"
+        points:
+          - "Extracted and processed operational data with Excel and Power Query, tracking daily KPIs by region and order type (Lead Time, on-time rate, backlog, productivity)."
+          - "Built overdue-shipment control reports to detect bottlenecks and SLA risks with e-commerce platforms early."
+          - "Ran root cause analysis (5 Whys) in underperforming areas, proposed and followed up corrective actions."
+          - "Reallocated volume across regions to reduce backlog and balance processing capacity."
+        achievements:
+          - "Set up daily early-warning statistics for overdue shipments, letting operations act before backlog built up."
+      - title: "Process Digitization & System Rollout (01/2024 – 06/2026)"
+        points:
+          - "Gathered requirements from operations and finance, analyzed manual processes (salary surcharge approval, data access) and proposed new system workflows."
+          - "Wrote BRDs covering business flows, calculation rules and permissions. Worked with Dev and DA to define data-field requirements from operational actions."
+          - "Tested features before release, logged defects and confirmed acceptance with operations users."
+        achievements:
+          - "Salary surcharge screen for payroll accounting and implementation specialists: out-of-KPI costs are proposed, reviewed and approved in one system flow instead of manual handling."
+          - "Role-based data access: each role sees only the data within its assigned scope."
+      - title: "Cost Leakage & Payroll Control (01/2024 – 06/2026)"
+        points:
+          - "Reviewed out-of-KPI cost requests (support shippers, ferry costs) and payroll with system data and operational logic, cutting unjustified spend."
+          - "Evaluated productivity, volume and overtime. Built the proposal process for salary mechanisms and out-of-KPI costs, making approvals faster, accurate and cash-flow controlled."
+        achievements:
+          - "Cut out-of-KPI costs by 50-60% per month."
+      - title: "SOPs & Quality for Key Accounts (01/2024 – 06/2026)"
+        points:
+          - "Built dedicated SOPs for MWG (Mobile World, Dien May Xanh) and Apple, and controlled committed Lead Time for TikTok, MWG, Apple."
+          - "Built the payment collection and reconciliation process for Pharmacy partners, ensuring SLA and cash flow back to partners."
+          - "Communicated, trained and led execution teams on standard processes down to area and regional levels."
+        achievements:
+          - "MWG 100% first-attempt pickup, over 90% first-attempt delivery. TikTok 95% on-time delivery."
+          - "Apple: daily operations and key campaigns met commitments 100%."
+          - "Pharmacy partners: 100% on-time collection reconciliation, securing partner cash flow."
 
 skills:
-  - "SOP design"
-  - "Process mapping"
-  - "Cost control"
-  - "BRD"
-  - "System testing and rollout"
-  - "SQL"
-  - "Excel, Power Query"
-  - "Apps Script"
-  - "AI tools (Claude)"
-  - "Power BI (learning)"
-  - "Python (learning)"
+  - name: "Operations"
+    items: ["SOP design", "Cost control", "Productivity", "Process mapping"]
+  - name: "Business analysis"
+    items: ["Requirements", "BRD", "Testing", "System rollout"]
+  - name: "Data"
+    items: ["SQL", "Excel (index/match, pivots, Power Query)", "Apps Script"]
+  - name: "Soft skills"
+    items: ["Cross-functional work", "Influence without authority"]
+  - name: "AI tools (Claude)"
+    items: ["Analysis", "Reporting", "Documentation"]
 
-about:
-  - "My work sits between post offices, Product and Tech. I capture problems on the ground, trace the cause in the data, and turn the fix into an SOP or a system feature."
-  - "I have controlled committed lead time for TikTok, MWG and Apple, and rolled out new processes to post offices. My degree is in Finance and Banking from the Industrial University of Ho Chi Minh City."
+learning:
+  - "Power BI: operations dashboards for cost, SLA and productivity"
+  - "Python (pandas, numpy) for cleaning and analyzing operational data"
+  - "Applied statistics, volume forecasting, anomaly detection"
+
+education:
+  - "Industrial University of Ho Chi Minh City, Major: Finance – Banking"
+  - "Foreign language: English (Intermediate)"
