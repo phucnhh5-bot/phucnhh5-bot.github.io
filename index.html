@@ -3,206 +3,166 @@ layout: null
 ---
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ site.data.profile.name }}</title>
-    <link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}">
-    <script>
-        try {
-            document.documentElement.dataset.mode = localStorage.getItem('mode') || 'light';
-            document.documentElement.dataset.theme = localStorage.getItem('theme') || 'navy';
-        } catch (e) { }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.data.profile.name }}</title>
+  <link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}">
+  <script>
+    try {
+      document.documentElement.dataset.mode = localStorage.getItem('mode') || 'light';
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'navy';
+    } catch (e) {}
+  </script>
 </head>
-
 <body>
-    <nav class="menu">
-        <div class="container menu-content">
-            <a class="logo" href="#home">HP</a>
-            <div class="menu-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="menu-tools">
-                <button id="palette" type="button" aria-label="Choose color"><span class="dot"></span></button>
-                <button id="mode" type="button" aria-label="Light or dark mode">☾</button>
-                <div id="colors" hidden>
-                    <button type="button" data-color="navy" aria-label="Navy"></button>
-                    <button type="button" data-color="purple" aria-label="Purple"></button>
-                    <button type="button" data-color="green" aria-label="Green"></button>
-                    <button type="button" data-color="teal" aria-label="Teal"></button>
-                    <button type="button" data-color="orange" aria-label="Orange"></button>
-                    <button type="button" data-color="pink" aria-label="Pink"></button>
-                </div>
-            </div>
+  <nav class="menu">
+    <div class="container menu-content">
+      <a class="logo" href="#home">HP</a>
+      <div class="menu-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="menu-tools">
+        <button id="palette" type="button" aria-label="Choose color"><span class="dot"></span></button>
+        <button id="mode" type="button" aria-label="Light or dark mode">☾</button>
+        <div id="colors" hidden>
+          <button type="button" data-color="navy" aria-label="Navy"></button>
+          <button type="button" data-color="purple" aria-label="Purple"></button>
+          <button type="button" data-color="green" aria-label="Green"></button>
+          <button type="button" data-color="teal" aria-label="Teal"></button>
+          <button type="button" data-color="orange" aria-label="Orange"></button>
+          <button type="button" data-color="pink" aria-label="Pink"></button>
         </div>
-    </nav>
+      </div>
+    </div>
+  </nav>
 
-    <header class="hero" id="home">
-        <div class="container hero-content">
-            <div>
-                <p class="hello">Hello, I'm</p>
-                <h1>{{ site.data.profile.name }}</h1>
-                <p class="title">{{ site.data.profile.title }}</p>
-                <p>{{ site.data.profile.intro }}</p>
-                <div class="stats">
-                    {% for stat in site.data.profile.stats %}
-                    <div>
-                        <strong>{{ stat.number }}</strong>
-                        <span>{{ stat.label }}</span>
-                    </div>
-                    {% endfor %}
-                </div>
-                <a class="button" href="mailto:{{ site.data.profile.email }}">Email me</a>
-                        <button class="button outline" type="button" onclick="window.print()">Print CV</button>
-            </div>
-            <img class="photo" src="photo.jpg" alt="Portrait of {{ site.data.profile.name }}">
+  <header class="hero" id="home">
+    <div class="container hero-content">
+      <div>
+        <p class="hello">Hello, I'm</p>
+        <h1>{{ site.data.profile.name }}</h1>
+        <p class="title">{{ site.data.profile.title }}</p>
+        <p>{{ site.data.profile.intro }}</p>
+        <div class="stats">
+          {% for stat in site.data.profile.stats %}
+          <div>
+            <strong>{{ stat.number }}</strong>
+            <span>{{ stat.label }}</span>
+          </div>
+          {% endfor %}
         </div>
-    </header>
+        <a class="button" href="mailto:{{ site.data.profile.email }}">Email me</a>
+        <button class="button outline" type="button" onclick="window.print()">Print CV</button>
+      </div>
+      <img class="photo" src="photo.jpg" alt="Portrait of {{ site.data.profile.name }}">
+    </div>
+  </header>
 
-    <main class="container">
-        <h2 id="about">About me</h2>
-        {% for text in site.data.profile.about %}
-        <p>{{ text }}</p>
+  <main class="container">
+    <h2 id="about">About me</h2>
+    {% for text in site.data.profile.about %}
+    <p>{{ text }}</p>
+    {% endfor %}
+
+    <h2 id="experience">Experience</h2>
+    {% for job in site.data.profile.jobs %}
+    <div class="job">
+      <h3>{{ job.role }}</h3>
+      <p class="period">{{ job.company }}, {{ job.period }}</p>
+      {% for area in job.areas %}
+      <h4>{{ area.title }}</h4>
+      <ul>
+        {% for point in area.points %}
+        <li>{{ point }}</li>
         {% endfor %}
-
-        <h2 id="experience">Experience</h2>
-        {% for job in site.data.profile.jobs %}
-        <div class="job">
-            <h3>{{ job.role }}</h3>
-            <p class="period">{{ job.company }}, {{ job.period }}</p>
-            {% for area in job.areas %}
-            <h4>{{ area.title }}</h4>
-            <ul>
-                {% for point in area.points %}
-                <li>{{ point }}</li>
-                {% endfor %}
-            </ul>
-            {% if area.achievements %}
-            <div class="achievements">
-                <strong>Achievements</strong>
-                <ul>
-                    {% for item in area.achievements %}
-                    <li>{{ item }}</li>
-                    {% endfor %}
-                </ul>
-            </div>
-            {% endif %}
-            {% endfor %}
-        </div>
-        {% endfor %}
-
-        <h2 id="skills">Skills</h2>
-        <div class="skill-grid">
-            {% for group in site.data.profile.skills %}
-            <div class="skill-card">
-                <span class="skill-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        {% case group.icon %}
-                        {% when "operations" %}
-                        <path d="M14 17H5" />
-                        <path d="M19 7h-9" />
-                        <circle cx="17" cy="17" r="3" />
-                        <circle cx="7" cy="7" r="3" />
-                        {% when "analysis" %}
-                        <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
-                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
-                        <path d="M12 11h4" />
-                        <path d="M12 16h4" />
-                        <path d="M8 11h.01" />
-                        <path d="M8 16h.01" />
-                        {% when "data" %}
-                        <ellipse cx="12" cy="5" rx="9" ry="3" />
-                        <path d="M3 5v14a9 3 0 0 0 18 0V5" />
-                        <path d="M3 12a9 3 0 0 0 18 0" />
-                        {% when "people" %}
-                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                        <path d="M16 3.128a4 4 0 0 1 0 7.744" />
-                        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                        <circle cx="9" cy="7" r="4" />
-                        {% when "ai" %}
-                        <path
-                            d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
-                        <path d="M20 2v4" />
-                        <path d="M22 4h-4" />
-                        <circle cx="4" cy="20" r="2" />
-                        {% when "tools" %}
-                        <path
-                            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
-                        {% endcase %}
-                    </svg>
-                </span>
-                <h3>{{ group.name }}</h3>
-                <ul>
-                    {% for item in group.items %}
-                    <li>{{ item }}</li>
-                    {% endfor %}
-                </ul>
-            </div>
-            {% endfor %}
-        </div>
-
-        <h2 id="learning">Continuous learning</h2>
+      </ul>
+      {% if area.achievements %}
+      <div class="achievements">
+        <strong>Achievements</strong>
         <ul>
-            {% for item in site.data.profile.learning %}
-            <li>{{ item }}</li>
-            {% endfor %}
+          {% for item in area.achievements %}
+          <li>{{ item }}</li>
+          {% endfor %}
         </ul>
+      </div>
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endfor %}
 
-        <h2 id="education">Education</h2>
+    <h2 id="skills">Skills</h2>
+    <div class="skill-grid">
+      {% for group in site.data.profile.skills %}
+      <div class="skill-card">
+        <span class="skill-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            {% case group.icon %}
+            {% when "operations" %}<path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>
+            {% when "analysis" %}<rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>
+            {% when "data" %}<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>
+            {% when "people" %}<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/>
+            {% when "ai" %}<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/>
+            {% when "tools" %}<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/>
+            {% endcase %}
+          </svg>
+        </span>
+        <h3>{{ group.name }}</h3>
         <ul>
-            {% for item in site.data.profile.education %}
-            <li>{{ item }}</li>
-            {% endfor %}
+          {% for item in group.items %}
+          <li>{{ item }}</li>
+          {% endfor %}
         </ul>
+      </div>
+      {% endfor %}
+    </div>
 
-        <section class="touch" id="contact">
-            <h2>Get in touch</h2>
-            <p class="touch-text">{{ site.data.profile.contact_text }}</p>
+    <h2 id="education">Education</h2>
+    <ul>
+      {% for item in site.data.profile.education %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
 
-            <div class="cards">
-                <a class="card" href="mailto:{{ site.data.profile.email }}">
-                    <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="4" width="20" height="16" rx="2" />
-                            <path d="m22 7-10 6L2 7" />
-                        </svg></span>
-                    <h3>Email</h3>
-                    <p>{{ site.data.profile.email }}</p>
-                </a>
-                <a class="card" href="{{ site.data.profile.linkedin }}" target="_blank" rel="noopener">
-                    <span class="icon">in</span>
-                    <h3>LinkedIn</h3>
-                    <p>View my profile</p>
-                </a>
-                <a class="card" href="tel:{{ site.data.profile.phone }}">
-                    <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="6" y="2" width="12" height="20" rx="2" />
-                            <path d="M11 18h2" />
-                        </svg></span>
-                    <h3>Call</h3>
-                    <p>{{ site.data.profile.phone }}</p>
-                </a>
-                <div class="card">
-                    <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 22s8-7 8-12a8 8 0 0 0-16 0c0 5 8 12 8 12z" />
-                            <circle cx="12" cy="10" r="3" />
-                        </svg></span>
-                    <h3>Location</h3>
-                    <p>{{ site.data.profile.location }}</p>
-                </div>
-            </div>
-        </section>
-    </main>
-    <script src="script.js?v={{ site.time | date: '%s' }}"></script>
+    <h2 id="learning">Continuous learning</h2>
+    <ul>
+      {% for item in site.data.profile.learning %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+
+    <section class="touch" id="contact">
+      <h2>Get in touch</h2>
+      <p class="touch-text">{{ site.data.profile.contact_text }}</p>
+
+      <div class="cards">
+        <a class="card" href="mailto:{{ site.data.profile.email }}">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <h3>Email</h3>
+          <p>{{ site.data.profile.email }}</p>
+        </a>
+        <a class="card" href="{{ site.data.profile.linkedin }}" target="_blank" rel="noopener">
+          <span class="icon">in</span>
+          <h3>LinkedIn</h3>
+          <p>View my profile</p>
+        </a>
+        <a class="card" href="tel:{{ site.data.profile.phone }}">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+          <h3>Call</h3>
+          <p>{{ site.data.profile.phone }}</p>
+        </a>
+        <div class="card">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-7 8-12a8 8 0 0 0-16 0c0 5 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h3>Location</h3>
+          <p>{{ site.data.profile.location }}</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js?v={{ site.time | date: '%s' }}"></script>
 </body>
-
 </html>

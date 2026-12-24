@@ -31,22 +31,6 @@ jobs:
     company: "Giao Hang Tiet Kiem Joint Stock Company (GHTK)"
     period: "06/2022 – 06/2026"
     areas:
-      - title: "Operational KPI Monitoring & Root Cause Analysis (06/2022 – 12/2023)"
-        points:
-          - "Extracted and processed operational data with Excel and Power Query, tracking daily KPIs by region and order type (Lead Time, on-time rate, backlog, productivity)."
-          - "Built overdue-shipment control reports to detect bottlenecks and SLA risks with e-commerce platforms early."
-          - "Ran root cause analysis (5 Whys) in underperforming areas, proposed and followed up corrective actions."
-          - "Reallocated volume across regions to reduce backlog and balance processing capacity."
-        achievements:
-          - "Set up daily early-warning statistics for overdue shipments, letting operations act before backlog built up."
-      - title: "Process Digitization & System Rollout (01/2024 – 06/2026)"
-        points:
-          - "Gathered requirements from operations and finance, analyzed manual processes (salary surcharge approval, data access) and proposed new system workflows."
-          - "Wrote BRDs covering business flows, calculation rules and permissions. Worked with Dev and DA to define data-field requirements from operational actions."
-          - "Tested features before release, logged defects and confirmed acceptance with operations users."
-        achievements:
-          - "Salary surcharge screen for payroll accounting and implementation specialists: out-of-KPI costs are proposed, reviewed and approved in one system flow instead of manual handling."
-          - "Role-based data access: each role sees only the data within its assigned scope."
       - title: "Cost Leakage & Payroll Control (01/2024 – 06/2026)"
         points:
           - "Reviewed out-of-KPI cost requests (support shippers, ferry costs) and payroll with system data and operational logic, cutting unjustified spend."
@@ -62,6 +46,22 @@ jobs:
           - "MWG 100% first-attempt pickup, over 90% first-attempt delivery. TikTok 95% on-time delivery."
           - "Apple: daily operations and key campaigns met commitments 100%."
           - "Pharmacy partners: 100% on-time collection reconciliation, securing partner cash flow."
+      - title: "Process Digitization & System Rollout (01/2024 – 06/2026)"
+        points:
+          - "Gathered requirements from operations and finance, analyzed manual processes (salary surcharge approval, data access) and proposed new system workflows."
+          - "Wrote BRDs covering business flows, calculation rules and permissions. Worked with Dev and DA to define data-field requirements from operational actions."
+          - "Tested features before release, logged defects and confirmed acceptance with operations users."
+        achievements:
+          - "Salary surcharge screen for payroll accounting and implementation specialists: out-of-KPI costs are proposed, reviewed and approved in one system flow instead of manual handling."
+          - "Role-based data access: each role sees only the data within its assigned scope."
+      - title: "Operational KPI Monitoring & Root Cause Analysis (06/2022 – 12/2023)"
+        points:
+          - "Extracted and processed operational data with Excel and Power Query, tracking daily KPIs by region and order type (Lead Time, on-time rate, backlog, productivity)."
+          - "Built overdue-shipment control reports to detect bottlenecks and SLA risks with e-commerce platforms early."
+          - "Ran root cause analysis (5 Whys) in underperforming areas, proposed and followed up corrective actions."
+          - "Reallocated volume across regions to reduce backlog and balance processing capacity."
+        achievements:
+          - "Set up daily early-warning statistics for overdue shipments, letting operations act before backlog built up."
 
 skills:
   - name: "Operations"
@@ -82,16 +82,15 @@ skills:
   - name: "Tools"
     icon: "tools"
     items: ["Git", "GitHub Pages", "Google Antigravity", "Google Sheets"]
-  
+
+education:
+  - "Industrial University of Ho Chi Minh City, Major: Finance – Banking, graduated 2022"
+  - "Foreign language: English (Intermediate)"
 
 learning:
   - "Power BI: operations dashboards for cost, SLA and productivity"
   - "Python (pandas, numpy) for cleaning and analyzing operational data"
   - "Applied statistics, volume forecasting, anomaly detection"
-
-education:
-  - "Industrial University of Ho Chi Minh City, Major: Finance – Banking"
-  - "Foreign language: English (Intermediate)"
 
 contact_text: "Open to opportunities in operations excellence, process improvement and data analysis."
 linkedin: "https://www.linkedin.com/in/ph%C3%BAc-nguy%E1%BB%85n-905b1a202/"
