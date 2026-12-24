@@ -1,0 +1,138 @@
+/* Màu dùng chung cho cả trang */
+:root {
+    --main: #17345f;
+    --accent: #ffc629;
+    --soft: #f2f5f9;
+    --text: #1c2636;
+    --muted: #536073;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+h1,
+h2 {
+    color: var(--main);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 56px 0 20px;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Phần đầu trang */
+.hero {
+    background: var(--soft);
+    padding: 64px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.photo {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 14%;
+    box-shadow: 10px 10px 0 var(--accent);
+    flex-shrink: 0;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 12px 24px;
+    background: var(--main);
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Dòng thời gian kinh nghiệm */
+.job {
+    border-left: 3px solid var(--accent);
+    padding: 0 0 8px 24px;
+    margin-bottom: 32px;
+}
+
+.period {
+    color: var(--muted);
+    margin: 4px 0;
+}
+
+/* Kỹ năng */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills li {
+    background: var(--soft);
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+main {
+    padding-bottom: 64px;
+}
+
+/* Màn hình điện thoại */
+@media (max-width: 700px) {
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 32px;
+    }
+
+    .photo {
+        width: 200px;
+        height: 200px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+}
