@@ -603,3 +603,203 @@ h1 {
         gap: 12px;
     }
 }
+
+/* Nút Print CV */
+.button {
+    border: 2px solid var(--main);
+    margin-right: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.button.outline {
+    background: transparent;
+    color: var(--main);
+}
+
+/* Bản in ra giấy hoặc lưu PDF */
+@media print {
+    @page {
+        size: A4;
+        margin: 11mm;
+    }
+
+    :root,
+    [data-mode="dark"] {
+        --main: var(--brand);
+        --on-main: #ffffff;
+        --icon-text: var(--accent);
+        --end: var(--brand);
+        --bg: #ffffff;
+        --soft: #f2f5f9;
+        --text: #1c2636;
+        --muted: #536073;
+        --line: #d5dce5;
+        color-scheme: light;
+    }
+
+    * {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    body {
+        font-size: 10pt;
+        line-height: 1.35;
+    }
+
+    .menu,
+    .button,
+    .hello {
+        display: none;
+    }
+
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+
+    .hero {
+        padding: 0 0 10px;
+        background: none;
+    }
+
+    .hero-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .photo {
+        width: 110px;
+        height: 110px;
+        box-shadow: none;
+    }
+
+    h1 {
+        font-size: 26pt;
+        background: none;
+        color: var(--main);
+    }
+
+    h2 {
+        font-size: 16pt;
+        margin: 18px 0 6px;
+    }
+
+    h3 {
+        font-size: 12pt;
+    }
+
+    h4 {
+        font-size: 11pt;
+        margin: 10px 0 4px;
+    }
+
+    h2,
+    h3,
+    h4,
+    .period {
+        break-after: avoid;
+    }
+
+    p,
+    ul {
+        margin-top: 4px;
+        margin-bottom: 4px;
+    }
+
+    li {
+        break-inside: avoid;
+    }
+
+    .title {
+        font-size: 12pt;
+    }
+
+    .stats {
+        margin: 8px 0 0;
+        gap: 8px 24px;
+    }
+
+    .stats div {
+        width: auto;
+    }
+
+    .stats strong {
+        font-size: 16pt;
+    }
+
+    .job {
+        margin-bottom: 12px;
+        padding: 0 0 0 14px;
+    }
+
+    .job li {
+        margin-bottom: 2px;
+    }
+
+    .achievements {
+        margin: 6px 0 10px;
+        padding: 8px 12px;
+        break-inside: avoid;
+    }
+
+    .achievements li::before {
+        top: 0;
+        width: 15px;
+        height: 15px;
+        font-size: 10px;
+        line-height: 15px;
+    }
+
+    .achievements li {
+        padding-left: 22px;
+    }
+
+    .skill-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        break-inside: avoid;
+    }
+
+    .skill-card {
+        padding: 10px 12px;
+        break-inside: avoid;
+    }
+
+    .skill-card li {
+        padding: 0;
+    }
+
+    .skill-icon {
+        display: none;
+    }
+
+    .touch {
+        margin-top: 18px;
+        break-inside: avoid;
+    }
+
+    .touch-text {
+        display: none;
+    }
+
+    .cards {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .card {
+        padding: 8px 4px;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .card p {
+        font-size: 8pt;
+    }
+}
