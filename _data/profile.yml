@@ -72,8 +72,10 @@ skills:
     items: ["SQL", "Excel (index/match, pivots, Power Query)", "Apps Script"]
   - name: "Soft skills"
     items: ["Cross-functional work", "Influence without authority"]
-  - name: "AI tools (Claude)"
-    items: ["Analysis", "Reporting", "Documentation"]
+  - name: "LLM & AI tools"
+    items: ["Claude", "OpenClaw", "AI-assisted analysis", "AI-assisted reporting", "Documentation"]
+  - name: "Tools"
+    items: ["Git", "GitHub Pages", "Google Antigravity", "Google Sheets"]
 
 learning:
   - "Power BI: operations dashboards for cost, SLA and productivity"
