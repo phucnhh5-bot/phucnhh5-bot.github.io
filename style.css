@@ -298,3 +298,219 @@ a.card:hover {
 .stats span {
     color: var(--muted);
 }
+
+/* ===== Bảng màu: brand là màu chính, accent là màu nhấn, end là màu cuối của tên ===== */
+:root {
+    --brand: #17345f;
+    --accent: #ffc629;
+    --end: #a87400;
+}
+
+[data-theme="purple"] {
+    --brand: #5b2bb5;
+    --accent: #c4b5fd;
+    --end: #1f4a80;
+}
+
+[data-theme="green"] {
+    --brand: #0f5a45;
+    --accent: #8fd9a8;
+    --end: #4f7f1a;
+}
+
+[data-theme="teal"] {
+    --brand: #0b5264;
+    --accent: #7fd6e0;
+    --end: #2f6fb5;
+}
+
+[data-theme="orange"] {
+    --brand: #9a3b0a;
+    --accent: #ffb27a;
+    --end: #b8860b;
+}
+
+[data-theme="pink"] {
+    --brand: #a3195b;
+    --accent: #f9a8d4;
+    --end: #6d3fc0;
+}
+
+/* Nền sáng */
+:root {
+    --main: var(--brand);
+    --on-main: #ffffff;
+    --icon-text: var(--accent);
+    --bg: #ffffff;
+    --line: #d5dce5;
+}
+
+/* Nền tối */
+[data-mode="dark"] {
+    --main: var(--accent);
+    --on-main: #121a26;
+    --icon-text: #121a26;
+    --end: #ffffff;
+    --bg: #121a26;
+    --soft: #1c2738;
+    --text: #eef2f7;
+    --muted: #aab6c6;
+    --line: #34425a;
+    color-scheme: dark;
+}
+
+body {
+    background: var(--bg);
+}
+
+.menu {
+    background: var(--bg);
+    border-color: var(--line);
+}
+
+.card {
+    border-color: var(--line);
+}
+
+.button,
+.menu .logo {
+    color: var(--on-main);
+}
+
+.icon {
+    color: var(--icon-text);
+}
+
+main a:not(.card) {
+    color: var(--main);
+}
+
+/* Tên chuyển màu */
+.hello {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: var(--muted);
+}
+
+h1 {
+    width: fit-content;
+    padding: 4px 0;
+    background: linear-gradient(90deg, var(--main), var(--end));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Menu và các nút */
+.menu .logo {
+    margin-right: 0;
+}
+
+.menu-links {
+    display: flex;
+    gap: 28px;
+    margin: 0 auto;
+}
+
+.menu-tools {
+    position: relative;
+    display: flex;
+    gap: 8px;
+}
+
+.menu-tools button {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--soft);
+    color: var(--text);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.dot {
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--brand) 50%, var(--accent) 50%);
+}
+
+#colors {
+    position: absolute;
+    top: 48px;
+    right: 0;
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--bg);
+}
+
+#colors[hidden] {
+    display: none;
+}
+
+#colors button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--brand) 50%, var(--accent) 50%);
+}
+
+#colors [data-color="navy"] {
+    --brand: #17345f;
+    --accent: #ffc629;
+}
+
+#colors [data-color="purple"] {
+    --brand: #5b2bb5;
+    --accent: #c4b5fd;
+}
+
+#colors [data-color="green"] {
+    --brand: #0f5a45;
+    --accent: #8fd9a8;
+}
+
+#colors [data-color="teal"] {
+    --brand: #0b5264;
+    --accent: #7fd6e0;
+}
+
+#colors [data-color="orange"] {
+    --brand: #9a3b0a;
+    --accent: #ffb27a;
+}
+
+#colors [data-color="pink"] {
+    --brand: #a3195b;
+    --accent: #f9a8d4;
+}
+
+@media (max-width: 700px) {
+    html {
+        scroll-padding-top: 120px;
+    }
+
+    .menu-content {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .menu-links {
+        order: 3;
+        width: 100%;
+        margin: 0;
+        gap: 0;
+        justify-content: space-between;
+    }
+}

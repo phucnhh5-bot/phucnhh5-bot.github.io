@@ -8,21 +8,43 @@ layout: null
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.data.profile.name }}</title>
   <link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}">
+  <script>
+    try {
+      document.documentElement.dataset.mode = localStorage.getItem('mode') || 'light';
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'navy';
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <nav class="menu">
     <div class="container menu-content">
       <a class="logo" href="#home">HP</a>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+      <div class="menu-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="menu-tools">
+        <button id="palette" type="button" aria-label="Choose color"><span class="dot"></span></button>
+        <button id="mode" type="button" aria-label="Light or dark mode">☾</button>
+        <div id="colors" hidden>
+          <button type="button" data-color="navy" aria-label="Navy"></button>
+          <button type="button" data-color="purple" aria-label="Purple"></button>
+          <button type="button" data-color="green" aria-label="Green"></button>
+          <button type="button" data-color="teal" aria-label="Teal"></button>
+          <button type="button" data-color="orange" aria-label="Orange"></button>
+          <button type="button" data-color="pink" aria-label="Pink"></button>
+        </div>
+      </div>
     </div>
   </nav>
 
   <header class="hero" id="home">
     <div class="container hero-content">
       <div>
+        <p class="hello">Hello, I'm</p>
         <h1>{{ site.data.profile.name }}</h1>
         <p class="title">{{ site.data.profile.title }}</p>
         <p>{{ site.data.profile.intro }}</p>
@@ -124,5 +146,6 @@ layout: null
       </div>
     </section>
   </main>
+  <script src="script.js?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
