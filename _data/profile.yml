@@ -1,0 +1,29 @@
+name: "Nguyễn Hồ Hồng Phúc"
+title: "Operations Excellence Analyst"
+intro: "4+ years in e-commerce delivery operations at GHTK and GHN. I use data to find cost leakages, standardize SOPs and improve processes."
+email: "hophuc.document@gmail.com"
+
+jobs:
+  - role: "Operational Excellence Specialist"
+    company: "Giao Hang Nhanh (GHN)"
+    period: "06/2026 – 11/2026"
+    points:
+      - "Analyzed post office issues to find root causes and proposed process or feature solutions."
+      - "Turned operational and key account needs into business requirements for Product and Tech."
+      - "POP pilot: compensation cases down 62.5%, compensation value down 61.9%."
+
+  - role: "Implementation Specialist"
+    company: "Giao Hang Tiet Kiem (GHTK)"
+    period: "06/2022 – 06/2026"
+    points:
+      - "Cut out-of-KPI costs by 50-60% per month."
+      - "Built dedicated SOPs for MWG and Apple."
+      - "Wrote BRDs and tested new system features with Dev and DA."
+
+skills:
+  - "SOP design"
+  - "Cost control"
+  - "BRD"
+  - "SQL"
+  - "Excel, Power Query"
+  - "Apps Script"
